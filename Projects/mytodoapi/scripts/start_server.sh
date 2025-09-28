@@ -1,0 +1,1 @@
+nohup java -jar /var/www/my-todo-api/target/my-todo-api-0.0.1-SNAPSHOT.jar &

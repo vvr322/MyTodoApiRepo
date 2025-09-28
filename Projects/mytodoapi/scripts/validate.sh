@@ -1,0 +1,1 @@
+curl -f http://localhost:8080/api/tasks || exit 1
